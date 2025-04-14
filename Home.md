@@ -11,8 +11,7 @@
     * `EnemyController` (敵単体)
     * `EnemyManager` (敵集団)
     * `GameManager` (ゲーム全体)
-3.  **スクリプト間の連携**
-4.  **まとめ & 質疑応答**
+
 
 ---
 
